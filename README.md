@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/shiro-app](https://github.com/MarshMeadow/shiro-app)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Fastani app 
 
 The entire source code for the official fastani app. Contributions, Issues and Requests are all very welcome! 
