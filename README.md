@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/shiro-app](https://github.com/MarshMeadow/shiro-app)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # The official Shiro android app (SHUT DOWN)
 
 **Site**: https://shiro.is
